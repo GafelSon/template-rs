@@ -17,7 +17,7 @@ A production-ready Rust project template with interactive CLI initialization.
 ### 1. Clone the Template
 
 ```bash
-git clone https://github.com/yourusername/template-rs.git my-project
+git clone https://github.com/GafelSon/template-rs.git my-project
 cd my-project
 ```
 
