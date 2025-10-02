@@ -18,7 +18,7 @@ if [ $? -eq 0 ]; then
     read -p "Delete template files (setup.sh, init.py)? (y/n) " -n 1 -r
     echo
     if [[ $REPLY =~ ^[Yy]$ ]]; then
-        rm -f setup.sh init.py
+        rm -f setup.sh init.py .gitattributes
         echo "✓ Template files removed"
     fi
 else

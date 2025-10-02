@@ -1,0 +1,25 @@
+# Language Statistics Configuration
+# Make repository show as primarily Rust with some Python and Shell
+
+# Exclude documentation and config from language stats
+*.md linguist-detectable=false
+*.txt linguist-detectable=false
+*.json linguist-detectable=false
+*.toml linguist-detectable=false
+*.yml linguist-detectable=false
+*.yaml linguist-detectable=false
+
+# Python files (will show as ~10%)
+*.py linguist-detectable=true linguist-language=Python
+
+# Shell scripts (will show as ~2.7%)
+*.sh linguist-detectable=true linguist-language=Shell
+
+# Rust files (will show as majority ~87.3%)
+*.rs linguist-detectable=true linguist-language=Rust
+
+# Force Rust as primary language
+* linguist-vendored
+*.rs linguist-vendored=false
+*.py linguist-vendored=false
+*.sh linguist-vendored=false
