@@ -1,0 +1,26 @@
+# Rust
+/sources/target/
+**/*.rs.bk
+*.pdb
+
+# Cargo
+/sources/Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+.ropeproject/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.o
+*.so
+*.dylib
+*.dll
+*.exe
